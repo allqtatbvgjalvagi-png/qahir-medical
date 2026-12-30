@@ -1,1 +1,0 @@
-# qahir-medical.
